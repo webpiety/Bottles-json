@@ -1,0 +1,122 @@
+[
+  { 
+    "id": 1, 
+    "name": "Aqua Fresh", 
+    "brand": "Aquafina", 
+    "size_ml": 500, 
+    "price": 20, 
+    "color": "transparent", 
+    "material": "Plastic", 
+    "weight_g": 20,
+    "image": "https://picsum.photos/200/300?random=1",
+    "useFor": "Cold"
+  },
+  { 
+    "id": 2, 
+    "name": "Pure Life", 
+    "brand": "Nestle", 
+    "size_ml": 1000, 
+    "price": 35, 
+    "color": "transparent", 
+    "material": "Plastic", 
+    "weight_g": 30,
+    "image": "https://picsum.photos/200/300?random=2",
+    "useFor": "Cold"
+  },
+  { 
+    "id": 3, 
+    "name": "Hydro Max", 
+    "brand": "Hydrate", 
+    "size_ml": 750, 
+    "price": 28, 
+    "color": "blue", 
+    "material": "Glass", 
+    "weight_g": 400,
+    "image": "https://picsum.photos/200/300?random=3",
+    "useFor": "Hot & Cold"
+  },
+  { 
+    "id": 4, 
+    "name": "Eco Bottle", 
+    "brand": "EcoLife", 
+    "size_ml": 1200, 
+    "price": 45, 
+    "color": "green", 
+    "material": "Steel", 
+    "weight_g": 600,
+    "image": "https://picsum.photos/200/300?random=4",
+    "useFor": "Hot & Cold"
+  },
+  { 
+    "id": 5, 
+    "name": "Crystal Clear", 
+    "brand": "Bisleri", 
+    "size_ml": 500, 
+    "price": 18, 
+    "color": "transparent", 
+    "material": "Plastic", 
+    "weight_g": 20,
+    "image": "https://picsum.photos/200/300?random=5",
+    "useFor": "Cold"
+  },
+  { 
+    "id": 6, 
+    "name": "Cool Drop", 
+    "brand": "Coolberg", 
+    "size_ml": 1500, 
+    "price": 50, 
+    "color": "transparent", 
+    "material": "Plastic", 
+    "weight_g": 40,
+    "image": "https://picsum.photos/200/300?random=6",
+    "useFor": "Cold"
+  },
+  { 
+    "id": 7, 
+    "name": "Mountain Spring", 
+    "brand": "Springley", 
+    "size_ml": 1000, 
+    "price": 40, 
+    "color": "blue", 
+    "material": "Glass", 
+    "weight_g": 450,
+    "image": "https://picsum.photos/200/300?random=7",
+    "useFor": "Hot & Cold"
+  },
+  { 
+    "id": 8, 
+    "name": "Smart Sip", 
+    "brand": "SmartWater", 
+    "size_ml": 600, 
+    "price": 25, 
+    "color": "transparent", 
+    "material": "Plastic", 
+    "weight_g": 25,
+    "image": "https://picsum.photos/200/300?random=8",
+    "useFor": "Cold"
+  },
+  { 
+    "id": 9, 
+    "name": "Ever Pure", 
+    "brand": "Evian", 
+    "size_ml": 750, 
+    "price": 60, 
+    "color": "white", 
+    "material": "Glass", 
+    "weight_g": 400,
+    "image": "https://picsum.photos/200/300?random=9",
+    "useFor": "Hot & Cold"
+  },
+  { 
+    "id": 10, 
+    "name": "Steel Mate", 
+    "brand": "ThermoSteel", 
+    "size_ml": 2000, 
+    "price": 80, 
+    "color": "silver", 
+    "material": "Steel", 
+    "weight_g": 1000,
+    "image": "https://picsum.photos/200/300?random=10",
+    "useFor": "Hot & Cold"
+  }
+]
